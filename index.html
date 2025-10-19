@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>˚˖𓍢 ✧˚.🎀 Cozy Journal</h1>
+        <p>Your personal space for mood, reflection, and gratitude.</p>
+    </header>
+
+    <section id="entry-form">
+        <h2>Add Today's Entry</h2>
+        <form id="journal-form">
+            <label for="mood">How are you feeling today?</label>
+            <select id="mood" required>
+                <option value="">Select Mood</option>
+                <option value="happy">😊 Happy</option>
+                <option value="calm">😌 Calm</option>
+                <option value="sad">😢 Sad</option>
+                <option value="inspired">✨ Inspired</option>
+                <option value="tired">😴 Tired</option>
+                <option value="excited">🎉 Excited</option>
+                <option value="anxious">😰 Anxious</option>
+            </select>
+
+            <label for="entry">Write your thoughts (optional):</label>
+            <textarea id="entry" placeholder="What's on your mind?"></textarea>
+
+            <label for="gratitude">Gratitude note or highlight of the day:</label>
+            <input type="text" id="gratitude" placeholder="Something you're thankful for...">
+
+            <button type="submit">Save Entry</button>
+        </form>
+    </section>
+<button id="clear-entries" class="clear-btn">Clear All Entries</button>
+
+    <section id="mood-tracker">
+        <h2>Mood Tracker</h2>
+        <div id="mood-graph"></div>
+    </section>
+
+    <section id="past-entries">
+        <h2>Past Entries</h2>
+        <div id="entries-list"></div>
+    </section>
+
+    <footer>
+        <p>🌿 Stay cozy and reflect often.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
